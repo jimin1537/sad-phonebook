@@ -1,0 +1,27 @@
+# SAD Phone Book 구현 작업 목록 (Task List)
+
+- [x] **1단계: 개발 환경 구성 및 프로젝트 세팅**
+  - [x] `package.json` 생성 및 필요한 모듈 (`react`, `react-dom`, `@supabase/supabase-js`, `vite`, `lucide-react`) 설정
+  - [x] `vite.config.js` 설정
+  - [x] `.env.example` 및 `.env.local` 파일 구성
+- [x] **2단계: Supabase 데이터베이스 구축**
+  - [x] Supabase 프로젝트 연동용 `db_setup.sql` SQL 스크마 파일 생성
+  - [x] Row Level Security(RLS) 비활성화 가이드라인 설계
+- [x] **3단계: 프론트엔드 기초 설계**
+  - [x] `index.html` 내 Google Fonts(Outfit, Inter) 및 스타일 시트 링크 추가
+  - [x] `src/supabaseClient.js` 구현 (Supabase Client 초기화 및 미설정 예외 가드 장착)
+  - [x] `src/index.css` 디자인 시스템 구축 (Color variables, Dark/Light 테마 스타일 정의)
+- [x] **4단계: 핵심 CRUD 기능 및 UI 컴포넌트 개발**
+  - [x] `src/App.jsx` 내 대시보드 마크업 설계 (헤더, 사이드바, 메인 영역)
+  - [x] Supabase API 연동을 통한 연락처 전체 목록 조회(Read) 및 로딩 처리
+  - [x] 연락처 등록(Create) 및 수정(Update) 모달 구현
+  - [x] 연락처 삭제(Delete) 기능 구현 (확인 모달 포함)
+  - [x] 실시간 통합 검색(이름, 초성 검색, 전화번호) 구현
+- [x] **5단계: 디자인 고도화 및 인터랙션 최적화**
+  - [x] 네오 미니멀리즘 테마에 부합하는 CSS 세부 디테일 조정
+  - [x] 테마 토글(다크/라이트 모드) 스위처 기능 개발
+  - [x] 모바일/태블릿 반응형 뷰포트 레이아웃 최적화
+  - [x] 로컬 환경 변수 미인식 시의 LocalStorage Fallback 처리 구현
+- [x] **6단계: 검증 및 빌드 확인**
+  - [x] 로컬 환경 CRUD 연동 테스트 및 엣지 케이스 점검
+  - [x] 빌드 테스트(`npm run build`)를 통한 코드 무결성 확인 및 배포 준비
